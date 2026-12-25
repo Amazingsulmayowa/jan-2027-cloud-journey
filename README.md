@@ -4,7 +4,7 @@
 - **Name:** Suliat Mayowa Ogungbe
 - **Location / Timezone:** Saskatoon, Canada, CST (UTC-6)
 - **Why Cloud & DevOps:** I have a strong interest in how modern applications and systems operate, and I want practical skills in cloud infrastructure, automation, and deployment to build a long-term career in tech.
-- **2027 Goal:** Build a successful career in cloud computing and DevOps engineering by earning relevant certifications, building a portfolio of practical projects, and securing my first job in the field.
+- **2027 Goal:** To build a successful career in cloud computing and DevOps engineering by earning relevant certifications, building a portfolio of practical projects, and securing my first job in the field.
 
 ## Pre-Orientation Toolkit Check
 - Git: git version 2.54.0
